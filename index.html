@@ -93,24 +93,31 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero">
-      <div class="container hero__grid">
+      <div class="hero__slideshow" data-hero-slideshow aria-hidden="true">
+        <div class="hero__slide is-active" data-bg="https://images.unsplash.com/photo-1602497485099-e41a116a272c?auto=format&amp;fit=crop&amp;w=1920&amp;q=80"></div>
+        <div class="hero__slide" data-bg="https://images.unsplash.com/photo-1777919393730-463e2c0b7f4c?auto=format&amp;fit=crop&amp;w=1920&amp;q=80"></div>
+        <div class="hero__slide" data-bg="https://images.unsplash.com/photo-1723367194881-fe2e53534170?auto=format&amp;fit=crop&amp;w=1920&amp;q=80"></div>
+        <div class="hero__slide" data-bg="https://images.unsplash.com/photo-1760340769739-653d00200baf?auto=format&amp;fit=crop&amp;w=1920&amp;q=80"></div>
+        <div class="hero__slide" data-bg="https://images.unsplash.com/photo-1757030689760-3ec8be7326ae?auto=format&amp;fit=crop&amp;w=1920&amp;q=80"></div>
+      </div>
+      <div class="hero__scrim"></div>
+      <div class="container hero__content-wrap">
         <div class="hero__content">
           <p class="eyebrow">Guwahati, Assam · Northeast India</p>
           <h1 class="hero__title t-display">Engineering Assam's <span class="accent">Future.</span></h1>
           <p class="hero__lede t-body-lg">End-to-end civil engineering and construction solutions for residential, commercial, industrial and civic infrastructure across Assam and Northeast India.</p>
           <div class="hero__actions">
             <a href="contact.html" class="btn btn--primary">Request a Proposal</a>
-            <a href="projects.html" class="btn btn--secondary">View Projects</a>
+            <a href="projects.html" class="btn btn--on-dark">View Projects</a>
           </div>
         </div>
-        <div class="hero__media">
-          <div class="media media--tall" style="min-height:320px;height:100%;">
-            <span class="media__tag">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
-              Project photography placeholder
-            </span>
-          </div>
-        </div>
+      </div>
+      <div class="hero__dots" data-hero-dots aria-hidden="true">
+        <span class="hero__dot is-active"></span>
+        <span class="hero__dot"></span>
+        <span class="hero__dot"></span>
+        <span class="hero__dot"></span>
+        <span class="hero__dot"></span>
       </div>
     </section>
 
@@ -151,10 +158,7 @@
           </div>
           <div class="split__media reveal">
             <div class="media" style="height:100%;">
-              <span class="media__tag">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
-                Site photography placeholder
-              </span>
+              <img src="https://images.unsplash.com/photo-1609867271967-a82f85c48531?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Construction site with formwork and scaffolding" loading="lazy" />
             </div>
           </div>
         </div>
@@ -233,7 +237,7 @@
         </div>
         <div class="grid grid-5">
           <a href="industries.html#residential" class="industry-card reveal">
-            <div class="industry-card__media"><div class="media" style="height:100%;border:none;"></div></div>
+            <div class="industry-card__media"><div class="media" style="height:100%;border:none;"><img src="https://images.unsplash.com/photo-1755735340764-3b077cab0c5c?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Residential apartment building exterior" loading="lazy" /></div></div>
             <div class="industry-card__scrim"></div>
             <div class="industry-card__body">
               <span class="industry-card__index">01</span>
@@ -242,7 +246,7 @@
             </div>
           </a>
           <a href="industries.html#commercial" class="industry-card reveal">
-            <div class="industry-card__media"><div class="media" style="height:100%;border:none;"></div></div>
+            <div class="industry-card__media"><div class="media" style="height:100%;border:none;"><img src="https://images.unsplash.com/photo-1745015446589-7ee6f702d8c1?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Modern commercial office building facade" loading="lazy" /></div></div>
             <div class="industry-card__scrim"></div>
             <div class="industry-card__body">
               <span class="industry-card__index">02</span>
@@ -251,7 +255,7 @@
             </div>
           </a>
           <a href="industries.html#industrial" class="industry-card reveal">
-            <div class="industry-card__media"><div class="media" style="height:100%;border:none;"></div></div>
+            <div class="industry-card__media"><div class="media" style="height:100%;border:none;"><img src="https://images.unsplash.com/photo-1759390304053-38477bf0ff68?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Industrial warehouse interior" loading="lazy" /></div></div>
             <div class="industry-card__scrim"></div>
             <div class="industry-card__body">
               <span class="industry-card__index">03</span>
@@ -260,7 +264,7 @@
             </div>
           </a>
           <a href="industries.html#infrastructure" class="industry-card reveal">
-            <div class="industry-card__media"><div class="media" style="height:100%;border:none;"></div></div>
+            <div class="industry-card__media"><div class="media" style="height:100%;border:none;"><img src="https://images.unsplash.com/photo-1708357048212-1cdb297bb424?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Highway and bridge infrastructure" loading="lazy" /></div></div>
             <div class="industry-card__scrim"></div>
             <div class="industry-card__body">
               <span class="industry-card__index">04</span>
@@ -269,7 +273,7 @@
             </div>
           </a>
           <a href="industries.html#renovation" class="industry-card reveal">
-            <div class="industry-card__media"><div class="media" style="height:100%;border:none;"></div></div>
+            <div class="industry-card__media"><div class="media" style="height:100%;border:none;"><img src="https://images.unsplash.com/photo-1639953803381-e9c3f3a38253?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Building renovation with scaffolding" loading="lazy" /></div></div>
             <div class="industry-card__scrim"></div>
             <div class="industry-card__body">
               <span class="industry-card__index">05</span>

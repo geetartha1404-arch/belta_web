@@ -4,6 +4,8 @@ import { initReveal } from './js/reveal.js';
 import { initCounters } from './js/counters.js';
 import { initProjectsFilter, initFeaturedProjects } from './js/projects-filter.js';
 import { initContactForm } from './js/contact-form.js';
+import { initSmoothScroll } from './js/smooth-scroll.js';
+import { initHeroSlideshow } from './js/hero-slideshow.js';
 
 function initYear() {
   document.querySelectorAll('[data-year]').forEach((el) => {
@@ -19,4 +21,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initCounters();
   initContactForm();
   initReveal();
+  initSmoothScroll();
+  initHeroSlideshow();
 });
