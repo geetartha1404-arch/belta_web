@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>STRUKTUR - Services</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&amp;family=Inter:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#454747",
+                        "on-primary-fixed-variant": "#7a3000",
+                        "background": "#f9f9f9",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#e2dfe0",
+                        "on-primary-fixed": "#351000",
+                        "surface-container": "#eeeeee",
+                        "surface-container-high": "#e8e8e8",
+                        "inverse-primary": "#ffb693",
+                        "primary": "#a04100",
+                        "on-secondary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f0f1f1",
+                        "secondary-fixed-dim": "#c8c6c7",
+                        "tertiary": "#5d5f5f",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#e5e2e3",
+                        "primary-container": "#ff6b00",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "on-surface-variant": "#5a4136",
+                        "surface-tint": "#a04100",
+                        "on-secondary-container": "#636263",
+                        "error-container": "#ffdad6",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface": "#f9f9f9",
+                        "primary-fixed-dim": "#ffb693",
+                        "surface-variant": "#e2e2e2",
+                        "on-surface": "#1a1c1c",
+                        "on-tertiary-container": "#2f3132",
+                        "surface-dim": "#dadada",
+                        "primary-fixed": "#ffdbcc",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-secondary-fixed-variant": "#474647",
+                        "tertiary-container": "#989999",
+                        "secondary": "#5f5e5f",
+                        "surface-bright": "#f9f9f9",
+                        "surface-container-low": "#f3f3f4",
+                        "inverse-surface": "#2f3131",
+                        "outline-variant": "#e2bfb0",
+                        "on-secondary-fixed": "#1b1b1c",
+                        "on-primary-container": "#572000",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "outline": "#8e7164",
+                        "on-background": "#1a1c1c",
+                        "tertiary-fixed": "#e2e2e2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "grid-margin": "24px",
+                        "grid-gutter": "24px",
+                        "container-max-width": "1280px",
+                        "base": "8px",
+                        "section-gap-mobile": "64px",
+                        "section-gap-desktop": "128px"
+                    },
+                    "fontFamily": {
+                        "headline-xl-mobile": ["Montserrat"],
+                        "label-caps": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Montserrat"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "headline-xl": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "stat-number": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "headline-xl-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display-lg": ["72px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "800" }],
+                        "headline-xl": ["48px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "700" }],
+                        "stat-number": ["56px", { "lineHeight": "1.0", "fontWeight": "800" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+        .z-stack-overlap {
+            margin-top: -80px;
+            position: relative;
+            z-index: 10;
+        }
+        @media (max-width: 768px) {
+            .z-stack-overlap {
+                margin-top: -40px;
+            }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased overflow-x-hidden pt-20">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 dark:bg-inverse-surface/90 backdrop-blur-md border-b-2 border-on-surface dark:border-surface-variant flex justify-between items-center px-grid-margin h-20 max-w-container-max-width mx-auto left-0 right-0">
+<div class="flex items-center gap-4 hover:bg-primary/10 transition-all duration-150 p-2 rounded scale-95 active:scale-90 cursor-pointer md:hidden">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="menu">menu</span>
+</div>
+<div class="font-headline-md text-headline-md font-bold tracking-tighter text-on-surface dark:text-inverse-on-surface">STRUKTUR</div>
+<!-- Desktop Nav Placeholder -->
+<nav class="hidden md:flex gap-8">
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors font-headline-md text-headline-md text-sm" href="#">Home</a>
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors font-headline-md text-headline-md text-sm" href="#">About</a>
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors font-headline-md text-headline-md text-sm" href="#">Portfolio</a>
+<a class="text-primary font-bold border-b-2 border-primary font-headline-md text-headline-md text-sm pb-1" href="#">Services</a>
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors font-headline-md text-headline-md text-sm" href="#">Pricing</a>
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors font-headline-md text-headline-md text-sm" href="#">Blog</a>
+</nav>
+<button class="bg-primary-container text-white font-label-caps uppercase px-6 py-3 font-bold hover:bg-primary transition-colors duration-150 hidden md:block">
+            GET A QUOTE
+        </button>
+</header>
+<!-- NavigationDrawer (Mobile) -->
+<aside class="hidden bg-surface dark:bg-inverse-surface h-full w-80 fixed left-0 top-0 z-[60] border-r-4 border-primary shadow-2xl flex-col py-8" id="mobile-drawer">
+<div class="px-6 mb-8">
+<h2 class="font-headline-xl text-headline-xl font-black text-primary">STRUKTUR CONSTRUCT</h2>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container hover:translate-x-2 transition-transform duration-150 flex items-center gap-4" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span> Home
+            </a>
+<a class="text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container hover:translate-x-2 transition-transform duration-150 flex items-center gap-4" href="#">
+<span class="material-symbols-outlined" data-icon="business_center">business_center</span> About
+            </a>
+<a class="text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container hover:translate-x-2 transition-transform duration-150 flex items-center gap-4" href="#">
+<span class="material-symbols-outlined" data-icon="architecture">architecture</span> Portfolio
+            </a>
+<a class="bg-primary text-on-primary font-bold px-6 py-4 flex items-center gap-4" href="#">
+<span class="material-symbols-outlined" data-icon="construction">construction</span> Services
+            </a>
+<a class="text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container hover:translate-x-2 transition-transform duration-150 flex items-center gap-4" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span> Pricing
+            </a>
+<a class="text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container hover:translate-x-2 transition-transform duration-150 flex items-center gap-4" href="#">
+<span class="material-symbols-outlined" data-icon="article">article</span> Blog
+            </a>
+</nav>
+</aside>
+<!-- Hero Section -->
+<section class="relative h-[707px] w-full flex items-center">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="A macro, highly detailed close-up of architectural blueprints overlapping with raw construction materials like brushed steel and polished concrete. The lighting is dramatic and studio-quality, emphasizing the textures and precision of the lines. A subtle linear gradient fade at the bottom transitions seamlessly into a clean, light-mode background. The mood is highly professional, structured, and industrial." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD9PNjO5dsXaccpCEp3i2gOtySsLXrU0YS9lK6IufqEfZQxkQ5Ly1Vd5eA-3XjfNDr83KrVo8S182w3AQ7QwSLToJc9t9KO7pcB8RiQovRuo0V_hhWaqQm_aziPUG3COZ-dhHlqm4wWhB7Dk4hBbz9L7RClHt6yvzI4cvDU2-ARKNhXnaq9-FGoMk3CJ4YVCjmXeSImJlRImCOq4ToMjZTg5gl_YWSqZ1OykZddWNFhauV4BcQoZAY_')"></div>
+<div class="absolute inset-0 bg-gradient-to-b from-black/40 to-background"></div>
+</div>
+<div class="max-w-container-max-width mx-auto px-grid-margin relative z-10 w-full mt-20">
+<div class="max-w-3xl">
+<h1 class="font-display-lg text-display-lg md:font-display-lg md:text-display-lg font-display-lg-mobile text-display-lg-mobile text-white mb-6 uppercase">Precision Engineering.<br/>Visionary Design.</h1>
+<p class="font-body-lg text-body-lg text-white/90 mb-10 max-w-2xl">We transform ambitious concepts into enduring structures through meticulous planning and innovative architectural solutions.</p>
+<div class="flex gap-4">
+<button class="bg-primary-container text-white font-label-caps uppercase px-8 py-4 font-bold hover:bg-primary transition-colors duration-150 border-2 border-primary-container">
+                        Start a Project
+                    </button>
+<button class="bg-transparent text-white font-label-caps uppercase px-8 py-4 font-bold hover:bg-white/10 transition-colors duration-150 border-2 border-white">
+                        View Portfolio
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Content Canvas -->
+<main class="max-w-container-max-width mx-auto px-grid-margin py-section-gap-mobile md:py-section-gap-desktop relative z-20 z-stack-overlap">
+<!-- Services Intro -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-grid-gutter mb-20 bg-surface-container-lowest p-8 md:p-16 border-t-4 border-primary shadow-lg">
+<div class="col-span-1 md:col-span-5">
+<h2 class="font-headline-xl text-headline-xl text-on-surface mb-6 uppercase">Our Disciplines</h2>
+<div class="w-16 h-2 bg-primary-container mb-6"></div>
+</div>
+<div class="col-span-1 md:col-span-7 flex items-center">
+<p class="font-body-lg text-body-lg text-on-surface-variant">STRUKTUR provides comprehensive architectural and engineering services across multiple sectors. Our approach combines rigorous structural analysis with uncompromising aesthetic standards, ensuring every project stands as a testament to quality and resilience.</p>
+</div>
+</div>
+<!-- Service Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-grid-gutter mb-section-gap-mobile md:mb-section-gap-desktop">
+<!-- Service 1 -->
+<div class="group bg-surface-container-lowest border-2 border-on-surface p-8 transition-all duration-300 hover:border-b-8 hover:border-primary-container cursor-pointer flex flex-col h-full">
+<div class="mb-6 border-b-2 border-surface-variant pb-4 flex justify-between items-center">
+<span class="material-symbols-outlined text-4xl text-on-surface" data-icon="home_work">home_work</span>
+<span class="font-label-caps text-label-caps text-surface-variant/50">01</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4 uppercase">Residential Design</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-8">Custom home design that balances structural integrity with luxurious living spaces. We focus on sustainable materials and innovative spatial planning.</p>
+<a class="font-label-caps text-label-caps text-primary-container flex items-center gap-2 group-hover:gap-4 transition-all uppercase" href="#">Explore Discipline <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+<!-- Service 2 -->
+<div class="group bg-surface-container-lowest border-2 border-on-surface p-8 transition-all duration-300 hover:border-b-8 hover:border-primary-container cursor-pointer flex flex-col h-full">
+<div class="mb-6 border-b-2 border-surface-variant pb-4 flex justify-between items-center">
+<span class="material-symbols-outlined text-4xl text-on-surface" data-icon="domain">domain</span>
+<span class="font-label-caps text-label-caps text-surface-variant/50">02</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4 uppercase">Commercial Design</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-8">Scalable, efficient, and striking commercial structures designed to optimize workflow and establish a powerful corporate presence.</p>
+<a class="font-label-caps text-label-caps text-primary-container flex items-center gap-2 group-hover:gap-4 transition-all uppercase" href="#">Explore Discipline <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+<!-- Service 3 -->
+<div class="group bg-surface-container-lowest border-2 border-on-surface p-8 transition-all duration-300 hover:border-b-8 hover:border-primary-container cursor-pointer flex flex-col h-full">
+<div class="mb-6 border-b-2 border-surface-variant pb-4 flex justify-between items-center">
+<span class="material-symbols-outlined text-4xl text-on-surface" data-icon="hotel">hotel</span>
+<span class="font-label-caps text-label-caps text-surface-variant/50">03</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4 uppercase">Hospitality Design</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-8">Creating immersive environments for hotels and resorts. Our engineering ensures robust infrastructure while design delivers premium guest experiences.</p>
+<a class="font-label-caps text-label-caps text-primary-container flex items-center gap-2 group-hover:gap-4 transition-all uppercase" href="#">Explore Discipline <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+<!-- Service 4 -->
+<div class="group bg-surface-container-lowest border-2 border-on-surface p-8 transition-all duration-300 hover:border-b-8 hover:border-primary-container cursor-pointer flex flex-col h-full">
+<div class="mb-6 border-b-2 border-surface-variant pb-4 flex justify-between items-center">
+<span class="material-symbols-outlined text-4xl text-on-surface" data-icon="foundation">foundation</span>
+<span class="font-label-caps text-label-caps text-surface-variant/50">04</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4 uppercase">Renovation Management</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-8">Structural retrofitting and comprehensive modernization of existing buildings, ensuring compliance with contemporary safety and efficiency standards.</p>
+<a class="font-label-caps text-label-caps text-primary-container flex items-center gap-2 group-hover:gap-4 transition-all uppercase" href="#">Explore Discipline <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-on-surface dark:bg-surface-container-lowest border-t-8 border-primary w-full bottom-0 flat elevation">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-grid-gutter px-grid-margin py-section-gap-mobile md:py-16 max-w-container-max-width mx-auto">
+<div class="col-span-1 md:col-span-1 flex flex-col justify-center">
+<div class="font-headline-md text-headline-md text-white font-bold mb-4">STRUKTUR</div>
+<p class="font-label-caps text-label-caps text-surface-variant/50">© 2024 STRUKTUR ARCHITECTURAL &amp; ENGINEERING. ALL RIGHTS RESERVED.</p>
+</div>
+<div class="col-span-1 md:col-span-3 flex flex-wrap gap-8 md:justify-end items-center">
+<a class="text-surface-variant/70 hover:text-primary transition-colors font-body-md text-body-md" href="#">Privacy Policy</a>
+<a class="text-surface-variant/70 hover:text-primary transition-colors font-body-md text-body-md" href="#">Terms of Service</a>
+<a class="text-surface-variant/70 hover:text-primary transition-colors font-body-md text-body-md" href="#">Safety Standards</a>
+<a class="text-surface-variant/70 hover:text-primary transition-colors font-body-md text-body-md" href="#">Partner Portal</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple drawer toggle for mobile
+        document.querySelector('[data-icon="menu"]').addEventListener('click', function() {
+            const drawer = document.getElementById('mobile-drawer');
+            drawer.classList.toggle('hidden');
+            drawer.classList.toggle('flex');
+        });
+    </script>
+</body></html>

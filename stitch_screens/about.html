@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>STRUKTUR - About</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;family=Montserrat:wght@700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed-variant": "#454747",
+                      "on-primary-fixed-variant": "#7a3000",
+                      "background": "#f9f9f9",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-container": "#e2dfe0",
+                      "on-primary-fixed": "#351000",
+                      "surface-container": "#eeeeee",
+                      "surface-container-high": "#e8e8e8",
+                      "inverse-primary": "#ffb693",
+                      "primary": "#a04100",
+                      "on-secondary": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "inverse-on-surface": "#f0f1f1",
+                      "secondary-fixed-dim": "#c8c6c7",
+                      "tertiary": "#5d5f5f",
+                      "on-tertiary": "#ffffff",
+                      "secondary-fixed": "#e5e2e3",
+                      "primary-container": "#ff6b00",
+                      "on-tertiary-fixed": "#1a1c1c",
+                      "on-surface-variant": "#5a4136",
+                      "surface-tint": "#a04100",
+                      "on-secondary-container": "#636263",
+                      "error-container": "#ffdad6",
+                      "on-error": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "surface": "#f9f9f9",
+                      "primary-fixed-dim": "#ffb693",
+                      "surface-variant": "#e2e2e2",
+                      "on-surface": "#1a1c1c",
+                      "on-tertiary-container": "#2f3132",
+                      "surface-dim": "#dadada",
+                      "primary-fixed": "#ffdbcc",
+                      "surface-container-highest": "#e2e2e2",
+                      "on-secondary-fixed-variant": "#474647",
+                      "tertiary-container": "#989999",
+                      "secondary": "#5f5e5f",
+                      "surface-bright": "#f9f9f9",
+                      "surface-container-low": "#f3f3f4",
+                      "inverse-surface": "#2f3131",
+                      "outline-variant": "#e2bfb0",
+                      "on-secondary-fixed": "#1b1b1c",
+                      "on-primary-container": "#572000",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed-dim": "#c6c6c7",
+                      "outline": "#8e7164",
+                      "on-background": "#1a1c1c",
+                      "tertiary-fixed": "#e2e2e2"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "grid-margin": "24px",
+                      "grid-gutter": "24px",
+                      "container-max-width": "1280px",
+                      "base": "8px",
+                      "section-gap-mobile": "64px",
+                      "section-gap-desktop": "128px"
+              },
+              "fontFamily": {
+                      "headline-xl-mobile": [
+                              "Montserrat"
+                      ],
+                      "label-caps": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Montserrat"
+                      ],
+                      "display-lg-mobile": [
+                              "Montserrat"
+                      ],
+                      "headline-xl": [
+                              "Montserrat"
+                      ],
+                      "headline-md": [
+                              "Montserrat"
+                      ],
+                      "stat-number": [
+                              "Montserrat"
+                      ]
+              },
+              "fontSize": {
+                      "headline-xl-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "40px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "headline-xl": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "stat-number": [
+                              "56px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "fontWeight": "800"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+          .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+          }
+          .material-symbols-outlined.fill-icon {
+              font-variation-settings: 'FILL' 1;
+          }
+      </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md text-body-md antialiased overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 dark:bg-inverse-surface/90 backdrop-blur-md border-b-2 border-on-surface dark:border-surface-variant flex justify-between items-center px-grid-margin h-20 max-w-container-max-width mx-auto scale-95 active:scale-90" style="transition: transform 150ms;">
+<div class="flex items-center gap-4">
+<button class="text-on-surface dark:text-inverse-on-surface hover:bg-primary/10 transition-all duration-150 p-2 rounded-full md:hidden">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold tracking-tighter text-on-surface dark:text-inverse-on-surface">STRUKTUR</h1>
+</div>
+<nav class="hidden md:flex gap-8">
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors font-headline-md text-headline-md hover:bg-primary/10 duration-150 py-2 px-4 rounded-md" href="#">Home</a>
+<a class="text-primary font-bold border-b-2 border-primary font-headline-md text-headline-md py-2 px-4" href="#">About</a>
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors font-headline-md text-headline-md hover:bg-primary/10 duration-150 py-2 px-4 rounded-md" href="#">Portfolio</a>
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors font-headline-md text-headline-md hover:bg-primary/10 duration-150 py-2 px-4 rounded-md" href="#">Services</a>
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors font-headline-md text-headline-md hover:bg-primary/10 duration-150 py-2 px-4 rounded-md" href="#">Pricing</a>
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors font-headline-md text-headline-md hover:bg-primary/10 duration-150 py-2 px-4 rounded-md" href="#">Blog</a>
+</nav>
+<button class="bg-primary-container text-on-primary font-bold uppercase tracking-wider py-2 px-6 hover:bg-primary transition-colors duration-150">GET A QUOTE</button>
+</header>
+<!-- Mobile Navigation Drawer (Hidden by default, structure provided) -->
+<div class="hidden bg-surface dark:bg-inverse-surface h-full w-80 fixed left-0 top-0 z-[60] border-r-4 border-primary shadow-2xl flex-col h-full py-8 mechanical snap-to-grid movement">
+<h2 class="font-headline-xl text-headline-xl font-black text-primary px-6 mb-8">STRUKTUR CONSTRUCT</h2>
+<nav class="flex flex-col gap-2">
+<a class="text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container font-headline-md text-headline-md flex items-center gap-4 hover:translate-x-2 transition-transform duration-150" href="#"><span class="material-symbols-outlined">home</span>Home</a>
+<a class="bg-primary text-on-primary font-bold px-6 py-4 font-headline-md text-headline-md flex items-center gap-4 hover:translate-x-2 transition-transform duration-150" href="#"><span class="material-symbols-outlined">business_center</span>About</a>
+<a class="text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container font-headline-md text-headline-md flex items-center gap-4 hover:translate-x-2 transition-transform duration-150" href="#"><span class="material-symbols-outlined">architecture</span>Portfolio</a>
+<a class="text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container font-headline-md text-headline-md flex items-center gap-4 hover:translate-x-2 transition-transform duration-150" href="#"><span class="material-symbols-outlined">construction</span>Services</a>
+<a class="text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container font-headline-md text-headline-md flex items-center gap-4 hover:translate-x-2 transition-transform duration-150" href="#"><span class="material-symbols-outlined">payments</span>Pricing</a>
+<a class="text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container font-headline-md text-headline-md flex items-center gap-4 hover:translate-x-2 transition-transform duration-150" href="#"><span class="material-symbols-outlined">article</span>Blog</a>
+</nav>
+</div>
+<!-- Main Content -->
+<main class="pt-20"> <!-- Offset for fixed header -->
+<!-- Hero Section -->
+<section class="relative w-full h-[707px] min-h-[600px] flex items-end pb-section-gap-mobile md:pb-section-gap-desktop">
+<div class="absolute inset-0 z-0" data-alt="A high-end modern construction and architectural studio interior. Wide angle shot. Concrete walls, exposed steel beams, massive drafting tables with glowing monitors. The lighting is moody with shafts of natural light cutting through the space, creating a corporate yet highly creative atmosphere. A 50% charcoal gradient overlay darkens the bottom portion to ensure white text readability. Brutalist influences visible." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAk3FCzihPO32yH24e-XMw6ZrfJv4IONP4jvFB2HgPq8SPlUmmJZVoI6ZedNxc8fQq3klgz8pXVNAggg1cYyw-9OnAXvaj0sbzdFkgrWmW955S3BmfrmB4H2OAzJIVWVFXUSWTtXF9e_fce3TdqbX7ZlRNwhupvKHfXW76KYqUAlDe_SbV5YeKxUhb3-gb3L4yrVTvdKqM6_VbH6YoDbiMyWUIOJj-Hebm-XEZfPbfIhqwmReenuZCu');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent z-10"></div>
+<div class="relative z-20 max-w-container-max-width mx-auto px-grid-margin w-full">
+<div class="max-w-3xl">
+<p class="font-label-caps text-label-caps text-primary-container mb-4">ABOUT US</p>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-8">BUILDING THE FUTURE, ONE PILLAR AT A TIME.</h2>
+<p class="font-body-lg text-body-lg text-surface-variant max-w-xl">We are STRUKTUR. A collective of engineers, architects, and visionaries dedicated to creating enduring spaces that blend brutalist stability with modern aesthetics.</p>
+</div>
+</div>
+</section>
+<!-- Our Story Section (Asymmetric Layout) -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop max-w-container-max-width mx-auto px-grid-margin">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-grid-gutter items-center">
+<div class="md:col-span-5 md:col-start-1 relative z-10 bg-surface p-8 md:p-12 border-2 border-on-surface md:-mr-16 shadow-[8px_8px_0px_0px_rgba(26,28,28,1)]">
+<h3 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-surface mb-6">OUR STORY</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Founded on the principles of structural integrity and bold design, STRUKTUR began as a small drafting studio in 2005. Today, we are a leading force in commercial and high-end residential construction.</p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">We believe that every beam, every pour of concrete, and every drafted line must serve a greater purpose. Our approach is unyielding: perfection through precision.</p>
+<div class="flex gap-4">
+<div class="text-center">
+<span class="block font-stat-number text-stat-number text-primary-container">18</span>
+<span class="block font-label-caps text-label-caps text-on-surface mt-2">YEARS EST.</span>
+</div>
+<div class="w-px bg-surface-variant my-2"></div>
+<div class="text-center">
+<span class="block font-stat-number text-stat-number text-primary-container">400+</span>
+<span class="block font-label-caps text-label-caps text-on-surface mt-2">PROJECTS</span>
+</div>
+</div>
+</div>
+<div class="md:col-span-7 relative h-[400px] md:h-[600px] w-full">
+<img class="absolute inset-0 w-full h-full object-cover grayscale opacity-80 border-2 border-on-surface" data-alt="Black and white architectural photography showing the raw construction phase of a monumental concrete building. Massive concrete pillars rising against a bright sky. The image emphasizes the scale and brutalist nature of the structure. High contrast, emphasizing texture and form." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_bJboY6XwaBOuSpnQlpHtdCqRKlYJJHHMHHNMLHEqX3F3Ztoke3gsm5ds52gsPZ_YebkjNzMTQ2jr7NiECEpf2EDQtX7zTCTm2s7DL81dLHuvIMunjtY-QLneU460OwIT0OCb-hLJEaLgb2g1K9LkIaAHC97U2aPmox5FYSmG6B89gAWKbTHHb-3T4A35Jga91B2fucY993DgZv9khRJF_HHYiyvr9XWXDPrI88WqIveOdkQFqfqv"/>
+</div>
+</div>
+</section>
+<!-- Philosophy Section (Bento Grid) -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface-container-low border-y-2 border-on-surface">
+<div class="max-w-container-max-width mx-auto px-grid-margin">
+<div class="mb-16 text-center">
+<h3 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-surface mb-4">DESIGN PHILOSOPHY</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Our methodology is rooted in three core pillars: Resilience, Function, and Form.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-grid-gutter">
+<!-- Card 1 -->
+<div class="bg-surface p-8 border-2 border-on-surface group hover:border-b-8 hover:border-b-primary-container transition-all duration-150 flex flex-col justify-between min-h-[300px]">
+<span class="material-symbols-outlined text-primary-container text-[48px] mb-6">foundation</span>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-3">RESILIENCE</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Building structures designed to outlast generations. We prioritize material integrity and advanced engineering techniques over fleeting trends.</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface p-8 border-2 border-on-surface group hover:border-b-8 hover:border-b-primary-container transition-all duration-150 flex flex-col justify-between min-h-[300px]">
+<span class="material-symbols-outlined text-primary-container text-[48px] mb-6">square_foot</span>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-3">FUNCTION</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Every square foot must serve a purpose. We engineer spatial flow to maximize utility without compromising the spatial experience.</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface p-8 border-2 border-on-surface group hover:border-b-8 hover:border-b-primary-container transition-all duration-150 flex flex-col justify-between min-h-[300px]">
+<span class="material-symbols-outlined text-primary-container text-[48px] mb-6">polyline</span>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-3">FORM</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Brutal but beautiful. We embrace the raw nature of materials—exposed concrete, steel, and glass—crafted into striking geometric compositions.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Team Section -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop max-w-container-max-width mx-auto px-grid-margin">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div>
+<p class="font-label-caps text-label-caps text-primary-container mb-2">LEADERSHIP</p>
+<h3 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-surface">THE ARCHITECTS</h3>
+</div>
+<button class="border-2 border-on-surface text-on-surface font-label-caps text-label-caps py-3 px-8 hover:bg-on-surface hover:text-surface transition-colors duration-150">VIEW FULL TEAM</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-grid-gutter">
+<!-- Team Member 1 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden border-2 border-on-surface mb-4 bg-surface-container aspect-[3/4]">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-300 scale-100 group-hover:scale-105" data-alt="Professional portrait of a serious male head architect in his 50s. Wearing a tailored charcoal blazer over a black turtleneck. Shot against a raw concrete wall background. High contrast, dramatic lighting emphasizing experience and authority." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3irBPqWQXfSCRShft8aXEmXDMLzDRfBwOwbki5k7CSyzlEvnBmukAVuWqR-W5ciddR5U7mEqBPeZFbe-dX6cQZuokyKbMezqsuzIvN-4KllO2EcmfmsyukbIgSgq_A8oXzzfZz3wxXwjK--qIKrIZezpfkjtt6Zlon_G9_jLruyTcVGBvXJigw9Aj7_PS_rdQXv3IojXuusH8PexWhjNRUr7fzKxQXcBDa1X7IaFl8Q707SayxpSq"/>
+<div class="absolute inset-0 border-4 border-primary-container opacity-0 group-hover:opacity-100 transition-opacity duration-150 pointer-events-none"></div>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface">ELIAS VANCE</h4>
+<p class="font-label-caps text-label-caps text-primary-container mt-1">PRINCIPAL ARCHITECT</p>
+</div>
+<!-- Team Member 2 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden border-2 border-on-surface mb-4 bg-surface-container aspect-[3/4]">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-300 scale-100 group-hover:scale-105" data-alt="Professional portrait of a sharp female lead engineer in her 40s. Wearing glasses and a minimalist white blouse. Shot in a brightly lit modern office setting with architectural plans out of focus in the background. High contrast, crisp lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSgLF_Kupo4zTfB4bCZ0Sxin8v38hmNWVcdflAJ_N_ZRNVkU77sfV5n74I8pQ902NWS632UM-LblksxT1t9aNrgKJrAnQMgr3u8t76nFH7q3kU4zXxnwVlAlphTptGuluin1DhdkXZzal1qeg6Vm7KIxeMnjXe5DllQrnXUpY7XBQ7aLZOOCdPjZlKXQc0AQsHtNqx_U-hsNiDRehsgAHQOtInQAGs56tE8FP6VhNwZK0t2ch0-buQ"/>
+<div class="absolute inset-0 border-4 border-primary-container opacity-0 group-hover:opacity-100 transition-opacity duration-150 pointer-events-none"></div>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface">SARAH CHEN</h4>
+<p class="font-label-caps text-label-caps text-primary-container mt-1">LEAD STRUCTURAL ENGINEER</p>
+</div>
+<!-- Team Member 3 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden border-2 border-on-surface mb-4 bg-surface-container aspect-[3/4]">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-300 scale-100 group-hover:scale-105" data-alt="Professional portrait of a younger male design director in his 30s. Wearing a casual yet stylish dark denim shirt. Shot against a large pane of frosted glass. Moody lighting, creative and intense expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhnp4CPfvJRbNJjsN7tgSsUk615DajeGu9wl8IMuCQ86H3L_YAQpO-hZUuJqaO4FwolbgH6k5Q-ffp_B98xoCwH4s7is_aYkWv1xYk1xUBDTnb4sN8V2rwmk6hHDoVL-TavGO-EGsXZ2Y2Y7Wfu8rBNaEIlYzUBNSZHGqGFUWP7aYFy5F7NTst1juCCrijqqDjROgUv9642JV_IGwEQdVCzlJ347dhQAS-Epmupai4t_1zgxJx1Kg1"/>
+<div class="absolute inset-0 border-4 border-primary-container opacity-0 group-hover:opacity-100 transition-opacity duration-150 pointer-events-none"></div>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface">MARCUS TRENT</h4>
+<p class="font-label-caps text-label-caps text-primary-container mt-1">DIRECTOR OF DESIGN</p>
+</div>
+<!-- Team Member 4 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden border-2 border-on-surface mb-4 bg-surface-container aspect-[3/4]">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-300 scale-100 group-hover:scale-105" data-alt="Professional portrait of a female project manager in her late 30s. Wearing a tailored black suit jacket. Shot outdoors on a construction site with blurred steel scaffolding in the background. Bright, natural lighting, conveying confidence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAACNoKEeLTtRM1JPLejc997707F6cVuzrhx876Fl_LZCaZesYnKMPhZRPOLLPoflWdu2A2-agAkI-j1G_Kn-2OCjG8fAL3Ud60HYS0o5n2WYXIRVxPDvA6NzyzEwxMusowFQE63xLepok-Onks87OvY9W7Jg3EYlt2kJ9MWgBr2f5QtR6iotZbBWhhjyR6e9fra9wpXzrzZL1GtPtWM-L2UbiqHcrxQ_2N0SIaPHJ18SK6TOGf-eK0"/>
+<div class="absolute inset-0 border-4 border-primary-container opacity-0 group-hover:opacity-100 transition-opacity duration-150 pointer-events-none"></div>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface">ELENA ROSTOVA</h4>
+<p class="font-label-caps text-label-caps text-primary-container mt-1">SENIOR PROJECT MANAGER</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-on-surface dark:bg-surface-container-lowest border-t-8 border-primary w-full bottom-0 flat elevation">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-grid-gutter px-grid-margin py-section-gap-mobile md:py-16 max-w-container-max-width mx-auto">
+<div class="md:col-span-1">
+<span class="font-headline-md text-headline-md text-white mb-4 block">STRUKTUR</span>
+<p class="font-body-md text-body-md text-surface-variant/70 mb-4">Building the future with unwavering strength and uncompromising design.</p>
+</div>
+<div class="md:col-span-2 flex flex-col md:flex-row gap-8 md:justify-around">
+<div class="flex flex-col gap-2">
+<a class="text-surface-variant/70 hover:text-white hover:text-primary transition-colors instant feedback on link hover font-body-md text-body-md" href="#">Privacy Policy</a>
+<a class="text-surface-variant/70 hover:text-white hover:text-primary transition-colors instant feedback on link hover font-body-md text-body-md" href="#">Terms of Service</a>
+</div>
+<div class="flex flex-col gap-2">
+<a class="text-surface-variant/70 hover:text-white hover:text-primary transition-colors instant feedback on link hover font-body-md text-body-md" href="#">Safety Standards</a>
+<a class="text-surface-variant/70 hover:text-white hover:text-primary transition-colors instant feedback on link hover font-body-md text-body-md" href="#">Partner Portal</a>
+</div>
+</div>
+<div class="md:col-span-1 flex items-end md:justify-end">
+<p class="font-body-md text-body-md text-surface-variant/70 text-sm">© 2024 STRUKTUR ARCHITECTURAL &amp; ENGINEERING. ALL RIGHTS RESERVED.</p>
+</div>
+</div>
+</footer>
+</body></html>

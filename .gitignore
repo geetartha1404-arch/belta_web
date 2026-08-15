@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+*.log
+
+# local tooling config, not project source
+.claude/
+
+# unused reference repos (not part of the site build)
+animate-ui/
+inspira-ui/
+lenis/
+shadcn.md

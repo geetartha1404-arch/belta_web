@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>STRUKTUR - Construction Company</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&amp;family=Inter:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#454747",
+                        "on-primary-fixed-variant": "#7a3000",
+                        "background": "#f9f9f9",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#e2dfe0",
+                        "on-primary-fixed": "#351000",
+                        "surface-container": "#eeeeee",
+                        "surface-container-high": "#e8e8e8",
+                        "inverse-primary": "#ffb693",
+                        "primary": "#a04100",
+                        "on-secondary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f0f1f1",
+                        "secondary-fixed-dim": "#c8c6c7",
+                        "tertiary": "#5d5f5f",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#e5e2e3",
+                        "primary-container": "#ff6b00",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "on-surface-variant": "#5a4136",
+                        "surface-tint": "#a04100",
+                        "on-secondary-container": "#636263",
+                        "error-container": "#ffdad6",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface": "#f9f9f9",
+                        "primary-fixed-dim": "#ffb693",
+                        "surface-variant": "#e2e2e2",
+                        "on-surface": "#1a1c1c",
+                        "on-tertiary-container": "#2f3132",
+                        "surface-dim": "#dadada",
+                        "primary-fixed": "#ffdbcc",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-secondary-fixed-variant": "#474647",
+                        "tertiary-container": "#989999",
+                        "secondary": "#5f5e5f",
+                        "surface-bright": "#f9f9f9",
+                        "surface-container-low": "#f3f3f4",
+                        "inverse-surface": "#2f3131",
+                        "outline-variant": "#e2bfb0",
+                        "on-secondary-fixed": "#1b1b1c",
+                        "on-primary-container": "#572000",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "outline": "#8e7164",
+                        "on-background": "#1a1c1c",
+                        "tertiary-fixed": "#e2e2e2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "grid-margin": "24px",
+                        "grid-gutter": "24px",
+                        "container-max-width": "1280px",
+                        "base": "8px",
+                        "section-gap-mobile": "64px",
+                        "section-gap-desktop": "128px"
+                    },
+                    "fontFamily": {
+                        "headline-xl-mobile": ["Montserrat"],
+                        "label-caps": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Montserrat"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "headline-xl": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "stat-number": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "headline-xl-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display-lg": ["72px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "800" }],
+                        "headline-xl": ["48px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "700" }],
+                        "stat-number": ["56px", { "lineHeight": "1.0", "fontWeight": "800" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+        .brutalist-button {
+            transition: all 150ms cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .brutalist-button:active {
+            transform: translateY(2px);
+        }
+        .hover-lift {
+            transition: transform 300ms cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .hover-lift:hover {
+            transform: translateY(-4px);
+        }
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f9f9f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #a04100;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ff6b00;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md antialiased overflow-x-hidden selection:bg-primary-container selection:text-white">
+<!-- TopAppBar (from JSON) -->
+<header class="bg-surface/90 dark:bg-inverse-surface/90 backdrop-blur-md fixed top-0 w-full z-50 border-b-2 border-on-surface dark:border-surface-variant transition-transform duration-300" id="main-header">
+<div class="flex justify-between items-center px-grid-margin h-20 max-w-container-max-width mx-auto">
+<div class="flex items-center gap-4">
+<button aria-label="Open menu" class="lg:hidden text-primary dark:text-primary-fixed hover:bg-primary/10 transition-all duration-150 p-2 rounded scale-95 active:scale-90" onclick="document.getElementById('mobile-drawer').classList.toggle('-translate-x-full')">
+<span class="material-symbols-outlined text-[32px]">menu</span>
+</button>
+<a class="font-headline-md text-headline-md font-bold tracking-tighter text-on-surface dark:text-inverse-on-surface" href="#">STRUKTUR</a>
+</div>
+<!-- Desktop Navigation -->
+<nav class="hidden lg:flex gap-8 items-center h-full">
+<a class="h-full flex items-center text-primary font-bold border-b-2 border-primary pt-2 px-2" href="#">Home</a>
+<a class="h-full flex items-center text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors pt-2 px-2" href="#about">About</a>
+<a class="h-full flex items-center text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors pt-2 px-2" href="#portfolio">Portfolio</a>
+<a class="h-full flex items-center text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors pt-2 px-2" href="#services">Services</a>
+</nav>
+<button class="hidden md:block bg-primary-container text-white px-6 py-3 font-bold uppercase tracking-wide brutalist-button hover:bg-primary">GET A QUOTE</button>
+</div>
+</header>
+<!-- NavigationDrawer (Mobile - from JSON) -->
+<aside class="bg-surface dark:bg-inverse-surface h-full w-80 fixed left-0 top-0 z-[60] border-r-4 border-primary shadow-2xl transform -translate-x-full transition-transform duration-300 ease-in-out lg:hidden flex flex-col py-8" id="mobile-drawer">
+<div class="px-6 mb-8 flex justify-between items-center">
+<span class="font-headline-xl text-headline-xl font-black text-primary">STRUKTUR CONSTRUCT</span>
+<button class="text-on-surface p-2 hover:bg-surface-container rounded-full" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full')">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<nav class="flex-1 overflow-y-auto">
+<a class="flex items-center gap-4 bg-primary text-on-primary font-bold px-6 py-4" href="#">
+<span class="material-symbols-outlined">home</span>
+                Home
+            </a>
+<a class="flex items-center gap-4 text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container hover:translate-x-2 transition-transform duration-150" href="#about">
+<span class="material-symbols-outlined">business_center</span>
+                About
+            </a>
+<a class="flex items-center gap-4 text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container hover:translate-x-2 transition-transform duration-150" href="#portfolio">
+<span class="material-symbols-outlined">architecture</span>
+                Portfolio
+            </a>
+<a class="flex items-center gap-4 text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container hover:translate-x-2 transition-transform duration-150" href="#services">
+<span class="material-symbols-outlined">construction</span>
+                Services
+            </a>
+<a class="flex items-center gap-4 text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container hover:translate-x-2 transition-transform duration-150" href="#pricing">
+<span class="material-symbols-outlined">payments</span>
+                Pricing
+            </a>
+<a class="flex items-center gap-4 text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container hover:translate-x-2 transition-transform duration-150" href="#blog">
+<span class="material-symbols-outlined">article</span>
+                Blog
+            </a>
+</nav>
+</aside>
+<main class="pt-20"> <!-- Offset for fixed header -->
+<!-- Hero Section -->
+<section class="relative min-h-[795px] flex items-center pt-16 md:pt-0 overflow-hidden">
+<div class="absolute inset-0 z-0 w-full h-full flex justify-end">
+<div class="w-full md:w-2/3 h-full relative" data-alt="A striking, high-contrast architectural photograph of a modern skyscraper under construction against a clear blue sky. The image features strong geometric lines, steel beams, and reflective glass panels. The lighting is bright and directional, casting sharp shadows that emphasize the structural integrity. The aesthetic is industrial, modern, and high-end, utilizing a color palette of deep charcoal gray, stark white, and vibrant orange accents from construction cranes." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBtutIb6HxcGZWktwnrMMpvQCQudsiExQ5wFZ6wuVGi42VXQ54U461AcWiQiE9WovdbQdWgt22lBsRzqKiJUr0_QPr1te5604Ki6EPdOXNyc9ymRQPB7d5uJ_uB4h00TSirqaTnmDoZ_FXocFmhljTUmZejDXAgagJmEq-xmLt8mNkF1RFiK7COB7GvlJ2jLIQuPmkUFw4SNS2UAVOTsp7G7SqCAWPTWFrfB8RBHQffuvIl6jC7jNXj')">
+<!-- Overlay gradient for text readability on mobile and blending -->
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent w-full md:w-1/2 left-0"></div>
+<div class="absolute inset-0 bg-black/40 md:bg-black/20 mix-blend-multiply"></div>
+</div>
+</div>
+<div class="relative z-10 max-w-container-max-width mx-auto px-grid-margin w-full flex flex-col items-start pt-20 md:pt-0">
+<div class="bg-surface/90 md:bg-transparent backdrop-blur-sm md:backdrop-blur-none p-6 md:p-0 md:max-w-2xl border-l-8 border-primary-container">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-6 uppercase leading-[1.1]">
+                        BUILDING THE FUTURE WITH <span class="text-primary-container">PRECISION.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-lg">
+                        STRUKTUR delivers uncompromising architectural engineering and construction services. We construct iconic spaces with structural integrity that stands the test of time.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary-container text-white px-8 py-4 font-bold uppercase tracking-widest brutalist-button hover:bg-primary">Explore Projects</button>
+<button class="bg-transparent border-2 border-on-surface text-on-surface px-8 py-4 font-bold uppercase tracking-widest brutalist-button hover:bg-on-surface hover:text-white">Our Services</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Statistics Strip -->
+<section class="bg-surface-container-high py-12 border-y-2 border-surface-variant">
+<div class="max-w-container-max-width mx-auto px-grid-margin">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 divide-x-0 md:divide-x-2 divide-surface-variant">
+<div class="flex flex-col items-center md:items-start md:pl-8 text-center md:text-left">
+<span class="font-stat-number text-stat-number text-primary-container mb-2">150+</span>
+<span class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest">Projects Completed</span>
+</div>
+<div class="flex flex-col items-center md:items-start md:pl-8 text-center md:text-left">
+<span class="font-stat-number text-stat-number text-primary-container mb-2">25</span>
+<span class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest">Years Experience</span>
+</div>
+<div class="flex flex-col items-center md:items-start md:pl-8 text-center md:text-left">
+<span class="font-stat-number text-stat-number text-primary-container mb-2">40+</span>
+<span class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest">Industry Awards</span>
+</div>
+<div class="flex flex-col items-center md:items-start md:pl-8 text-center md:text-left">
+<span class="font-stat-number text-stat-number text-primary-container mb-2">100%</span>
+<span class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest">Client Satisfaction</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer (from JSON) -->
+<footer class="bg-on-surface dark:bg-surface-container-lowest border-t-8 border-primary relative z-10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-grid-gutter px-grid-margin py-section-gap-mobile md:py-16 max-w-container-max-width mx-auto">
+<div class="col-span-1 md:col-span-2">
+<h2 class="font-headline-md text-headline-md text-white mb-4">STRUKTUR</h2>
+<p class="font-body-md text-body-md text-surface-variant/70 mb-6 max-w-sm">Engineering excellence and architectural brilliance. Building a legacy of structural resilience.</p>
+<p class="font-label-caps text-label-caps text-surface-variant/50">© 2024 STRUKTUR ARCHITECTURAL &amp; ENGINEERING. ALL RIGHTS RESERVED.</p>
+</div>
+<div>
+<h3 class="font-label-caps text-label-caps text-white mb-4 uppercase tracking-widest">Company</h3>
+<ul class="space-y-2">
+<li><a class="font-body-md text-body-md text-surface-variant/70 hover:text-white hover:text-primary transition-colors instant feedback on link hover" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-body-md text-surface-variant/70 hover:text-white hover:text-primary transition-colors instant feedback on link hover" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-label-caps text-label-caps text-white mb-4 uppercase tracking-widest">Resources</h3>
+<ul class="space-y-2">
+<li><a class="font-body-md text-body-md text-surface-variant/70 hover:text-white hover:text-primary transition-colors instant feedback on link hover" href="#">Safety Standards</a></li>
+<li><a class="font-body-md text-body-md text-surface-variant/70 hover:text-white hover:text-primary transition-colors instant feedback on link hover" href="#">Partner Portal</a></li>
+</ul>
+</div>
+</div>
+</footer>
+</main>
+<script>
+        // Simple header hide/show on scroll for better UX
+        let lastScrollTop = 0;
+        const header = document.getElementById('main-header');
+        
+        window.addEventListener('scroll', () => {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            if (scrollTop > lastScrollTop && scrollTop > 100) {
+                // Scroll down
+                header.style.transform = 'translateY(-100%)';
+            } else {
+                // Scroll up
+                header.style.transform = 'translateY(0)';
+            }
+            lastScrollTop = scrollTop <= 0 ? 0 : scrollTop; // For Mobile or negative scrolling
+        }, false);
+    </script>
+</body></html>

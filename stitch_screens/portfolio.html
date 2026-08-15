@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>STRUKTUR - Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&amp;family=Inter:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#454747",
+                    "on-primary-fixed-variant": "#7a3000",
+                    "background": "#f9f9f9",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#e2dfe0",
+                    "on-primary-fixed": "#351000",
+                    "surface-container": "#eeeeee",
+                    "surface-container-high": "#e8e8e8",
+                    "inverse-primary": "#ffb693",
+                    "primary": "#a04100",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "inverse-on-surface": "#f0f1f1",
+                    "secondary-fixed-dim": "#c8c6c7",
+                    "tertiary": "#5d5f5f",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed": "#e5e2e3",
+                    "primary-container": "#ff6b00",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "on-surface-variant": "#5a4136",
+                    "surface-tint": "#a04100",
+                    "on-secondary-container": "#636263",
+                    "error-container": "#ffdad6",
+                    "on-error": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface": "#f9f9f9",
+                    "primary-fixed-dim": "#ffb693",
+                    "surface-variant": "#e2e2e2",
+                    "on-surface": "#1a1c1c",
+                    "on-tertiary-container": "#2f3132",
+                    "surface-dim": "#dadada",
+                    "primary-fixed": "#ffdbcc",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-secondary-fixed-variant": "#474647",
+                    "tertiary-container": "#989999",
+                    "secondary": "#5f5e5f",
+                    "surface-bright": "#f9f9f9",
+                    "surface-container-low": "#f3f3f4",
+                    "inverse-surface": "#2f3131",
+                    "outline-variant": "#e2bfb0",
+                    "on-secondary-fixed": "#1b1b1c",
+                    "on-primary-container": "#572000",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "outline": "#8e7164",
+                    "on-background": "#1a1c1c",
+                    "tertiary-fixed": "#e2e2e2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "grid-margin": "24px",
+                    "grid-gutter": "24px",
+                    "container-max-width": "1280px",
+                    "base": "8px",
+                    "section-gap-mobile": "64px",
+                    "section-gap-desktop": "128px"
+            },
+            "fontFamily": {
+                    "headline-xl-mobile": [
+                            "Montserrat"
+                    ],
+                    "label-caps": [
+                            "Inter"
+                    ],
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "display-lg": [
+                            "Montserrat"
+                    ],
+                    "display-lg-mobile": [
+                            "Montserrat"
+                    ],
+                    "headline-xl": [
+                            "Montserrat"
+                    ],
+                    "headline-md": [
+                            "Montserrat"
+                    ],
+                    "stat-number": [
+                            "Montserrat"
+                    ]
+            },
+            "fontSize": {
+                    "headline-xl-mobile": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "label-caps": [
+                            "12px",
+                            {
+                                    "lineHeight": "1.0",
+                                    "letterSpacing": "0.1em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display-lg": [
+                            "72px",
+                            {
+                                    "lineHeight": "1.1",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "800"
+                            }
+                    ],
+                    "display-lg-mobile": [
+                            "40px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "800"
+                            }
+                    ],
+                    "headline-xl": [
+                            "48px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.4",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "stat-number": [
+                            "56px",
+                            {
+                                    "lineHeight": "1.0",
+                                    "fontWeight": "800"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .masonry-grid {
+            column-count: 1;
+            column-gap: 24px;
+        }
+        @media (min-width: 768px) {
+            .masonry-grid {
+                column-count: 2;
+            }
+        }
+        @media (min-width: 1024px) {
+            .masonry-grid {
+                column-count: 3;
+            }
+        }
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md antialiased overflow-x-hidden pt-20">
+<!-- TopAppBar -->
+<header class="bg-surface/90 dark:bg-inverse-surface/90 backdrop-blur-md fixed top-0 w-full z-50 border-b-2 border-on-surface dark:border-surface-variant flex justify-between items-center px-grid-margin h-20 max-w-container-max-width mx-auto left-0 right-0">
+<div class="flex items-center gap-4">
+<button class="text-on-surface hover:bg-primary/10 transition-all duration-150 p-2 rounded-full hidden md:flex items-center justify-center">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="font-headline-md text-headline-md font-bold tracking-tighter text-on-surface dark:text-inverse-on-surface">STRUKTUR</div>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors font-body-md" href="#">Home</a>
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors font-body-md" href="#">About</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-body-md" href="#">Portfolio</a>
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors font-body-md" href="#">Services</a>
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors font-body-md" href="#">Pricing</a>
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary transition-colors font-body-md" href="#">Blog</a>
+</nav>
+<button class="hidden md:inline-block bg-primary-container text-white px-6 py-3 font-label-caps uppercase font-bold hover:bg-primary transition-colors duration-150">
+            GET A QUOTE
+        </button>
+<!-- Mobile Menu Trigger -->
+<button class="md:hidden text-on-surface p-2" id="mobile-menu-btn">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<!-- NavigationDrawer (Mobile) -->
+<div class="fixed inset-0 bg-surface/95 z-[60] transform -translate-x-full transition-transform duration-300 md:hidden flex flex-col h-full py-8 border-r-4 border-primary shadow-2xl w-80 left-0 top-0" id="mobile-nav">
+<div class="flex justify-between items-center px-6 mb-8">
+<div class="font-headline-xl text-headline-xl font-black text-primary">STRUKTUR CONSTRUCT</div>
+<button class="text-on-surface p-2" id="close-mobile-nav">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container flex items-center gap-4" href="#">
+<span class="material-symbols-outlined">home</span> Home
+            </a>
+<a class="text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container flex items-center gap-4" href="#">
+<span class="material-symbols-outlined">business_center</span> About
+            </a>
+<a class="bg-primary text-on-primary font-bold px-6 py-4 flex items-center gap-4" href="#">
+<span class="material-symbols-outlined">architecture</span> Portfolio
+            </a>
+<a class="text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container flex items-center gap-4" href="#">
+<span class="material-symbols-outlined">construction</span> Services
+            </a>
+<a class="text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container flex items-center gap-4" href="#">
+<span class="material-symbols-outlined">payments</span> Pricing
+            </a>
+<a class="text-on-surface dark:text-inverse-on-surface px-6 py-4 hover:bg-surface-container flex items-center gap-4" href="#">
+<span class="material-symbols-outlined">article</span> Blog
+            </a>
+</nav>
+</div>
+<!-- Main Content -->
+<main>
+<!-- Hero Section -->
+<section class="relative w-full h-[618px] md:h-[707px] flex items-end pb-section-gap-mobile md:pb-section-gap-desktop">
+<div class="absolute inset-0 w-full h-full">
+<div class="bg-cover bg-center w-full h-full absolute inset-0" data-alt="A striking exterior architectural photograph of a brutalist, modern concrete building at sunset. The structure features sharp geometric angles and deep shadows. The sky is a gradient of warm orange and deep charcoal. The scene is meticulously organized and visually striking, conveying authority and structural integrity. Minimalist, premium high-end construction aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBFeREFYwQgp6pTddiRRbaXSpBa6mcMOUaHPCX2oynrOuMJciKobKYTe63X2xe8uyZyXzBV7pC56uLcM9Ws2V4lk8UsMre5YOtATSn3opuzGBo1wwC1psJxFq-QKOkSov3WNZl0-drH9klnxAebD0ypsL58HvBc71DiKyRKWOyTGatSTlO0Rydk6Yl7WcgxeR_d5cdRu8xdho8ITt9DYz2RjGFpisB1HpZCypSdqt10rzclXRUITpqr')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/80 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max-width mx-auto px-grid-margin flex flex-col md:flex-row justify-between items-end">
+<div class="max-w-2xl mb-8 md:mb-0">
+<h1 class="font-display-lg-mobile md:font-display-lg text-on-surface mb-6 uppercase">Our Portfolio</h1>
+<p class="font-body-lg text-on-surface-variant max-w-lg">
+                        Showcasing structural integrity, modern design, and precision engineering across diverse sectors.
+                    </p>
+</div>
+<div class="flex gap-4 self-start md:self-end">
+<button class="bg-primary-container text-white px-8 py-4 font-label-caps uppercase hover:bg-primary transition-colors duration-150">
+                        View Latest
+                    </button>
+</div>
+</div>
+</section>
+<!-- Portfolio Content -->
+<section class="max-w-container-max-width mx-auto px-grid-margin py-section-gap-mobile md:py-section-gap-desktop">
+<!-- Category Filters -->
+<div class="flex flex-wrap gap-4 mb-16 border-b-2 border-surface-variant pb-6">
+<button class="font-label-caps text-on-surface border-b-4 border-primary pb-2 uppercase tracking-widest hover:text-primary transition-colors">All Projects</button>
+<button class="font-label-caps text-on-surface-variant pb-2 uppercase tracking-widest hover:text-primary transition-colors">Residential</button>
+<button class="font-label-caps text-on-surface-variant pb-2 uppercase tracking-widest hover:text-primary transition-colors">Commercial</button>
+<button class="font-label-caps text-on-surface-variant pb-2 uppercase tracking-widest hover:text-primary transition-colors">Industrial</button>
+</div>
+<!-- Masonry Grid -->
+<div class="masonry-grid">
+<!-- Project Item 1 -->
+<div class="masonry-item relative group overflow-hidden bg-surface-container-highest border-2 border-transparent hover:border-primary transition-colors duration-150">
+<img class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-500 ease-out" data-alt="A high-resolution architectural photograph of a modern commercial office building exterior. Featuring expansive glass facades supported by stark, dark grey steel framing. The lighting is crisp, midday sun casting sharp geometric shadows. The aesthetic is highly organized, representing robust engineering and premium corporate modern design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_2rL0o4wykLBrZp93VsUG2EKdozMd2Bhcnnzj77DyEx7RNaqA7t9vl6eNy2uNccsbfIIgUtu7fNgXyDNIuZe_4xVGBHi4_cb2nlq09J6zqEIBifqIHqtKGZnjcV72kXBvKENYz3p0pt1vDBEBTK36TzKuXI9DcOLx4Xdl62BxKktqn2H35bdBj5Lk78ksQq0uYwb4MOtqF-IyO0kNW2MobPwteMk24MqXiFXf3NQMn5OOb_1eBhJf"/>
+<div class="absolute inset-0 bg-on-surface/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+<span class="font-label-caps text-primary-container mb-2">Commercial</span>
+<h3 class="font-headline-md text-white mb-4">The Apex Tower</h3>
+<button class="self-start border-2 border-primary-container text-white px-6 py-2 font-label-caps uppercase hover:bg-primary-container transition-colors">View Project</button>
+</div>
+</div>
+<!-- Project Item 2 -->
+<div class="masonry-item relative group overflow-hidden bg-surface-container-highest border-2 border-transparent hover:border-primary transition-colors duration-150">
+<img class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-500 ease-out" data-alt="An interior shot of a high-end industrial facility. Polished concrete floors reflect stark overhead lighting. Massive structural steel beams and columns dominate the space, painted in a striking safety orange. The atmosphere is resilient, clean, and highly functional, highlighting meticulous construction quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGmeg6jYmsm1EoAB8lFyRKs49D2R1IXrL_LAn97Dpf-cfxfSZwCJIdF4b5lwD-VbHYgqGe7CG_C5zlwBEw--NMQtuT6NSaukxfYb0AYmoT3fgwtJoFZuOJLbD6DREX_x4tGR8OdN5FKAmPkCkgHPWc6dthXC9hplj9HaqEkmiEgQBKijbZPgrOlWZUdK1JZpMnKve9dtHBXIAMMoIJXgQB_AwaXjj61q3MiI1RTBGqrym3d0B1EjCN"/>
+<div class="absolute inset-0 bg-on-surface/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+<span class="font-label-caps text-primary-container mb-2">Industrial</span>
+<h3 class="font-headline-md text-white mb-4">Nexus Logistics Hub</h3>
+<button class="self-start border-2 border-primary-container text-white px-6 py-2 font-label-caps uppercase hover:bg-primary-container transition-colors">View Project</button>
+</div>
+</div>
+<!-- Project Item 3 -->
+<div class="masonry-item relative group overflow-hidden bg-surface-container-highest border-2 border-transparent hover:border-primary transition-colors duration-150">
+<img class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-500 ease-out" data-alt="Exterior view of an ultra-modern residential home nestled in a rocky landscape. The design features bold, brutalist concrete forms cantilevered over a steep drop. Large floor-to-ceiling windows reflect a moody, overcast sky. The overall tone is luxurious yet formidable, emphasizing structural stability in harsh environments." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWzgg4OsWnLOVhY2BPPYieizGYUICt7Fk07b272FMSEPh0UK1lhjusO1SY25ZeCEmvCjKjzqaXIzwzGEzZGNMZoEOxdFB_RYIRaxmtaYHn16RSw3NBHwHmDItutiZl77Kf86qMwweSl1jmB_h-Qk6COhZ8diNjljjdGiugF6vQCW-cQn1tvhta-22eyoH_qJPJ7WGVyHBYvuY7mb7LYVmsOb1-votFqvRfjEShUhD-1eZe-da_p7rP"/>
+<div class="absolute inset-0 bg-on-surface/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+<span class="font-label-caps text-primary-container mb-2">Residential</span>
+<h3 class="font-headline-md text-white mb-4">Cliffside Estate</h3>
+<button class="self-start border-2 border-primary-container text-white px-6 py-2 font-label-caps uppercase hover:bg-primary-container transition-colors">View Project</button>
+</div>
+</div>
+<!-- Project Item 4 -->
+<div class="masonry-item relative group overflow-hidden bg-surface-container-highest border-2 border-transparent hover:border-primary transition-colors duration-150">
+<img class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-500 ease-out" data-alt="A wide angle photograph of a newly constructed modern bridge. Thick concrete pillars support a sleek roadway. Shot during early morning with cool, blueish light emphasizing the stark structural elements. A vibrant orange sunset reflects off the nearby water. Minimalist, engineering-focused aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDyxFKQeEUTAKzkg9JSsL8JkYREqrrLgtI1UjJQMlJArqh1O01dQ_yiYOFHOY5Z1vCkW83l7vjhNExzmMkWkL9plQekDHhqaH7Q4yiUbXPr2ZvbzNejiG_KrGLesnHlTl9svk2YvZ0NELUFvDUrS7EgDk6MIMzCKiVorr54vp29V9h7XdsuD9lyZCZ9Rmi6j92NLvACUBZQC3GcwnpC02K9iOnUhDRpn10_TjIY5_Lhf8wtsZ-XYKK"/>
+<div class="absolute inset-0 bg-on-surface/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+<span class="font-label-caps text-primary-container mb-2">Infrastructure</span>
+<h3 class="font-headline-md text-white mb-4">Riverbend Crossing</h3>
+<button class="self-start border-2 border-primary-container text-white px-6 py-2 font-label-caps uppercase hover:bg-primary-container transition-colors">View Project</button>
+</div>
+</div>
+</div>
+<div class="mt-16 flex justify-center">
+<button class="border-2 border-on-surface text-on-surface px-8 py-4 font-label-caps uppercase hover:bg-on-surface hover:text-white transition-colors duration-150">
+                    Load More Projects
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-on-surface dark:bg-surface-container-lowest w-full bottom-0 border-t-8 border-primary">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-grid-gutter px-grid-margin py-section-gap-mobile md:py-16 max-w-container-max-width mx-auto">
+<div class="col-span-1 md:col-span-2">
+<div class="font-headline-md text-headline-md text-white mb-4">STRUKTUR</div>
+<p class="font-body-md text-surface-variant/70 max-w-sm mb-8">
+                    Engineered for endurance. Designed for tomorrow. High-end construction and architectural firm based in the metropolis.
+                </p>
+<div class="font-body-md text-primary-container dark:text-primary">
+                    © 2024 STRUKTUR ARCHITECTURAL &amp; ENGINEERING. ALL RIGHTS RESERVED.
+                </div>
+</div>
+<div class="col-span-1">
+<h4 class="font-label-caps text-white mb-6 tracking-widest uppercase">Company</h4>
+<ul class="flex flex-col gap-4">
+<li><a class="font-body-md text-surface-variant/70 hover:text-white transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-surface-variant/70 hover:text-white transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="font-label-caps text-white mb-6 tracking-widest uppercase">Resources</h4>
+<ul class="flex flex-col gap-4">
+<li><a class="font-body-md text-surface-variant/70 hover:text-white transition-colors" href="#">Safety Standards</a></li>
+<li><a class="font-body-md text-surface-variant/70 hover:text-white transition-colors" href="#">Partner Portal</a></li>
+</ul>
+</div>
+</div>
+</footer>
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const closeMobileNav = document.getElementById('close-mobile-nav');
+            const mobileNav = document.getElementById('mobile-nav');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileNav.classList.remove('-translate-x-full');
+            });
+
+            closeMobileNav.addEventListener('click', () => {
+                mobileNav.classList.add('-translate-x-full');
+            });
+        });
+    </script>
+</body></html>

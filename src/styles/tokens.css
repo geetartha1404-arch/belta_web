@@ -1,0 +1,89 @@
+:root {
+  /* Color: surfaces */
+  --color-white: #ffffff;
+  --color-surface: #f9f9f9;
+  --color-surface-alt: #f2f1ef;
+  --color-surface-strong: #e8e6e3;
+
+  /* Color: ink */
+  --color-ink: #1a1a1b;
+  --color-ink-soft: #4a4a4c;
+  --color-ink-muted: #6f6d6a;
+  --color-line: #1a1a1b;
+  --color-line-soft: #d8d5d0;
+
+  /* Color: accent (construction orange) */
+  --color-accent: #ff6b00;
+  --color-accent-deep: #a04100;
+  --color-accent-light: #ffb693;
+  --color-accent-tint: #fff1e8;
+
+  /* Color: inverse (on dark) */
+  --color-inverse-bg: #17181a;
+  --color-inverse-bg-soft: #232426;
+  --color-inverse-ink: #f4f3f1;
+  --color-inverse-ink-soft: #b8b6b2;
+
+  /* Feedback */
+  --color-error: #ba1a1a;
+  --color-success: #2f6e3f;
+
+  /* Typography */
+  --font-display: 'Montserrat', 'Arial Narrow', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --fs-display: clamp(2.5rem, 1.7rem + 3.5vw, 4.5rem);
+  --fs-headline-xl: clamp(1.9rem, 1.5rem + 1.8vw, 3rem);
+  --fs-headline-lg: clamp(1.5rem, 1.3rem + 1vw, 2.125rem);
+  --fs-headline-md: 1.5rem;
+  --fs-headline-sm: 1.25rem;
+  --fs-body-lg: 1.125rem;
+  --fs-body-md: 1rem;
+  --fs-body-sm: 0.9375rem;
+  --fs-label: 0.75rem;
+  --fs-stat: clamp(2.25rem, 1.9rem + 1.5vw, 3.5rem);
+
+  --lh-tight: 1.1;
+  --lh-snug: 1.25;
+  --lh-normal: 1.5;
+  --lh-relaxed: 1.65;
+
+  --ls-tight: -0.02em;
+  --ls-caps: 0.09em;
+
+  /* Spacing */
+  --space-section-lg: 128px;
+  --space-section-md: 96px;
+  --space-section-sm: 64px;
+  --grid-margin: 24px;
+  --grid-gutter: 24px;
+  --container-max: 1280px;
+  --container-narrow: 860px;
+
+  /* Motion */
+  --ease-mech: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 150ms;
+  --dur-med: 300ms;
+  --dur-slow: 600ms;
+
+  /* Elevation (hard shadow, no blur) */
+  --shadow-hard-sm: 6px 6px 0 0 var(--color-ink);
+  --shadow-hard-md: 10px 10px 0 0 var(--color-ink);
+  --shadow-hard-accent: 8px 8px 0 0 var(--color-accent);
+
+  /* Borders */
+  --border-hair: 1px solid var(--color-line);
+  --border-thin: 2px solid var(--color-line);
+  --border-thick: 4px solid var(--color-line);
+
+  --header-height: 84px;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --space-section-lg: 64px;
+    --space-section-md: 56px;
+    --space-section-sm: 40px;
+    --header-height: 68px;
+  }
+}
